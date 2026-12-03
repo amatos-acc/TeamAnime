@@ -1,0 +1,135 @@
+WARNING: Final field allParameters in class org.junit.platform.console.options.MainCommand has been mutated reflectively by class org.junit.platform.console.shadow.picocli.CommandLine$Model$FieldBinding in unnamed module @6956de9 (file:/Users/alexandermatos/Fall2026/CS_3354_OOD_Programming/Assignments/ChessProject/ConsoleChess/lib/junit-platform-console-standalone-1.11.4.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  ├─ PositionTest ✔
+│  │  ├─ everySquareRoundTrips() ✔
+│  │  ├─ e2MapsToRow6Column4() ✔
+│  │  ├─ cornersMapToArrayCorners() ✔
+│  │  ├─ parsingIgnoresCaseAndSurroundingSpaces() ✔
+│  │  ├─ equalPositionsHaveEqualHashCodes() ✔
+│  │  ├─ offBoardOrMalformedSquaresAreRejected(String) ✔
+│  │  │  ├─ [1] Z9 ✔
+│  │  │  ├─ [2] I1 ✔
+│  │  │  ├─ [3] A0 ✔
+│  │  │  ├─ [4] A9 ✔
+│  │  │  ├─ [5]  ✔
+│  │  │  ├─ [6] E ✔
+│  │  │  ├─ [7] E22 ✔
+│  │  │  ├─ [8] 22 ✔
+│  │  │  └─ [9] EE ✔
+│  │  ├─ offsetMovesByTheGivenDeltas() ✔
+│  │  ├─ nullIsRejected() ✔
+│  │  └─ boundsCheckCoversTheEdges() ✔
+│  ├─ InputParserTest ✔
+│  │  ├─ malformedInputIsInvalidWithAMessage(String) ✔
+│  │  │  ├─ [1] null ✔
+│  │  │  ├─ [2]  ✔
+│  │  │  ├─ [3]     ✔
+│  │  │  ├─ [4] Z9 E4 ✔
+│  │  │  ├─ [5] E2 ✔
+│  │  │  ├─ [6] E2 E4 E5 ✔
+│  │  │  ├─ [7] E2 E9 ✔
+│  │  │  ├─ [8] E7 E8 K ✔
+│  │  │  ├─ [9] moves ✔
+│  │  │  └─ [10] quit now ✔
+│  │  ├─ parsesAPromotionChoice() ✔
+│  │  ├─ parsesAMove() ✔
+│  │  ├─ parsesAMovesHint() ✔
+│  │  ├─ movesIgnoreCaseAndExtraSpaces() ✔
+│  │  └─ parsesKeywordCommands() ✔
+│  ├─ MoveStrategyTest ✔
+│  │  ├─ minimaxCapturesAHangingQueen() ✔
+│  │  ├─ minimaxFindsMateInOne() ✔
+│  │  ├─ evaluatorScoresMaterial() ✔
+│  │  ├─ randomStrategyAlwaysReturnsALegalMove() ✔
+│  │  ├─ everyDifficultyReturnsNullWhenThereIsNoLegalMove(Difficulty) ✔
+│  │  │  ├─ [1] Easy (random moves) ✔
+│  │  │  ├─ [2] Medium (looks 2 moves ahead) ✔
+│  │  │  └─ [3] Hard (looks 3 moves ahead) ✔
+│  │  ├─ strategiesDoNotChangeTheBoardTheyAreGiven() ✔
+│  │  └─ easyUsesTheRandomStrategy() ✔
+│  ├─ PieceMovementTest ✔
+│  │  ├─ loneMoveCountsOnAnEmptyBoard(PieceType, String, int) ✔
+│  │  │  ├─ QUEEN on D4 has 27 moves ✔
+│  │  │  ├─ ROOK on D4 has 14 moves ✔
+│  │  │  ├─ BISHOP on D4 has 13 moves ✔
+│  │  │  ├─ KNIGHT on D4 has 8 moves ✔
+│  │  │  ├─ KNIGHT on A1 has 2 moves ✔
+│  │  │  ├─ KING on D4 has 8 moves ✔
+│  │  │  └─ KING on A1 has 3 moves ✔
+│  │  ├─ pawnCapturesDiagonallyButNotStraight() ✔
+│  │  ├─ pawnCannotMoveTwoAfterLeavingTheStartRow() ✔
+│  │  ├─ pawnTwoStepIsBlockedByAPieceInFront() ✔
+│  │  ├─ pawnCannotMoveBackward() ✔
+│  │  ├─ queenCombinesRookAndBishopPatterns() ✔
+│  │  ├─ bishopCannotMoveStraight() ✔
+│  │  ├─ knightJumpsOverPieces() ✔
+│  │  ├─ pawnMovesOneOrTwoFromTheStart() ✔
+│  │  ├─ factoryCreatesTheRequestedType() ✔
+│  │  ├─ rookIsBlockedByItsOwnPawn() ✔
+│  │  ├─ sameSquareIsRejected() ✔
+│  │  └─ promotionLettersParseCaseInsensitively() ✔
+│  ├─ LogConfigTest ✔
+│  │  └─ gameEventsAreWrittenToTheLogFile() ✔
+│  ├─ BoardTest ✔
+│  │  ├─ copyIsIndependentOfTheOriginal() ✔
+│  │  ├─ capturedPiecesAreRecorded() ✔
+│  │  ├─ startingPositionHasSixteenPiecesPerSide() ✔
+│  │  ├─ squareAttackDetection() ✔
+│  │  ├─ startingPositionPutsPiecesOnTheRightSquares() ✔
+│  │  ├─ findKingLocatesBothKings() ✔
+│  │  ├─ pathIsBlockedByPiecesInBetween() ✔
+│  │  └─ emptyBoardHasNoKing() ✔
+│  └─ GameTest ✔
+│     ├─ SpecialMoves ✔
+│     │  ├─ cannotCastleThroughAnAttackedSquare() ✔
+│     │  ├─ cannotCastleAfterTheKingHasMoved() ✔
+│     │  ├─ pawnCanPromoteToAKnight() ✔
+│     │  ├─ enPassantCapturesThePassedPawn() ✔
+│     │  ├─ queensideCastlingMovesTheRook() ✔
+│     │  ├─ pawnPromotesToAQueenByDefault() ✔
+│     │  ├─ ordinaryPawnMoveIsNotAPromotion() ✔
+│     │  ├─ cannotCastleOutOfCheck() ✔
+│     │  ├─ enPassantMustBePlayedImmediately() ✔
+│     │  └─ kingsideCastlingMovesTheRook() ✔
+│     ├─ CheckAndOutcomes ✔
+│     │  ├─ noMovesAreAcceptedAfterCheckmate() ✔
+│     │  ├─ loadingAMatedPositionIsAlreadyOver() ✔
+│     │  ├─ checkIsDetectedAndMustBeAnswered() ✔
+│     │  ├─ foolsMateEndsWithBlackWinning() ✔
+│     │  └─ stalemateIsADraw() ✔
+│     ├─ InvalidMoves ✔
+│     │  ├─ movingTheOpponentsPiece() ✔
+│     │  ├─ sameSquare() ✔
+│     │  ├─ emptySourceSquare() ✔
+│     │  ├─ illegalPattern() ✔
+│     │  ├─ pinnedPieceCannotExposeItsKing() ✔
+│     │  ├─ capturingYourOwnPiece() ✔
+│     │  ├─ promotionChoiceOnANonPromotionMove() ✔
+│     │  └─ blockedPath() ✔
+│     └─ NormalPlay ✔
+│        ├─ legalMovesForAPawnAtTheStart() ✔
+│        ├─ captureRemovesTheEnemyPiece() ✔
+│        ├─ whiteMovesFirstAndTurnsAlternate() ✔
+│        ├─ listenersAreNotifiedOfMoves() ✔
+│        ├─ restartRestoresTheStartingPosition() ✔
+│        └─ startingPositionHasTwentyLegalMoves() ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 147 ms
+[        18 containers found      ]
+[         0 containers skipped    ]
+[        18 containers started    ]
+[         0 containers aborted    ]
+[        18 containers successful ]
+[         0 containers failed     ]
+[        98 tests found           ]
+[         0 tests skipped         ]
+[        98 tests started         ]
+[         0 tests aborted         ]
+[        98 tests successful      ]
+[         0 tests failed          ]
+
