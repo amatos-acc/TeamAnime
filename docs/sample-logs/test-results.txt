@@ -1,4 +1,4 @@
-WARNING: Final field allParameters in class org.junit.platform.console.options.MainCommand has been mutated reflectively by class org.junit.platform.console.shadow.picocli.CommandLine$Model$FieldBinding in unnamed module @6956de9 (file:/Users/alexandermatos/Fall2026/CS_3354_OOD_Programming/Assignments/ChessProject/ConsoleChess/lib/junit-platform-console-standalone-1.11.4.jar)
+WARNING: Final field allParameters in class org.junit.platform.console.options.MainCommand has been mutated reflectively by class org.junit.platform.console.shadow.picocli.CommandLine$Model$FieldBinding in unnamed module @6956de9 (file:lib/junit-platform-console-standalone-1.11.4.jar)
 WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
 WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
 ╷
